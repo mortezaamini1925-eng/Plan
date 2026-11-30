@@ -1,0 +1,6 @@
+{
+  "name": "سامان",
+  "description": "اپلیکیشن مدیریت زمان، وظایف، برنامه‌ریزی روزانه، عادت‌ها و تمرکز با تقویم جلالی و طراحی بومی فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

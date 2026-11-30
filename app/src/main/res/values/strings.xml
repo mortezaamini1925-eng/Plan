@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">سامان</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_tasks">وظایف</string>
+    <string name="nav_planning">برنامه‌ریزی</string>
+    <string name="nav_habits">عادت‌ها</string>
+    <string name="nav_profile">پروفایل</string>
+
+    <!-- Notification Channels & Messages -->
+    <string name="channel_tasks_name">یادآور وظایف و سررسیدها</string>
+    <string name="channel_tasks_desc">اعلان‌های یادآور زمان انجام وظایف و سررسیدهای نزدیک</string>
+    <string name="channel_habits_name">یادآور عادت‌های روزانه</string>
+    <string name="channel_habits_desc">اعلان‌های ثبت و پیگیری عادت‌های روزانه</string>
+    <string name="channel_schedule_name">برنامه‌ریزی و فعالیت‌ها</string>
+    <string name="channel_schedule_desc">اعلان‌های زمان شروع فعالیت‌های برنامه‌ریزی‌شده</string>
+    <string name="channel_focus_name">جلسات تمرکز</string>
+    <string name="channel_focus_desc">اعلان پایان جلسات تمرکز و پومودورو</string>
+
+    <string name="notif_task_title">یادآور وظیفه</string>
+    <string name="notif_deadline_title">هشدار سررسید نزدیک</string>
+    <string name="notif_habit_title">یادآور عادت روزانه</string>
+    <string name="notif_habit_default_body">یادت نره عادت امروزت رو ثبت کنی.</string>
+    <string name="notif_schedule_title">برنامه امروز</string>
+    <string name="notif_schedule_default_body">وقت انجام برنامه امروزته!</string>
+    <string name="notif_focus_title">پایان جلسه تمرکز</string>
+    <string name="notif_focus_body">آفرین! جلسه تمرکز با موفقیت به پایان رسید.</string>
+    <string name="notif_test_title">اعلان آزمایشی سامان</string>
+    <string name="notif_test_body">اعلان‌های فارسی سامان به درستی فعال هستند!</string>
+
+    <!-- Common Actions -->
+    <string name="action_add">افزودن</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_close">بستن</string>
+    <string name="action_confirm">تایید</string>
+</resources>
